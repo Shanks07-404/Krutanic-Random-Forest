@@ -24,7 +24,7 @@ The dataset used (`car_price_prediction_.csv`) includes several key features:
 ## 🛠️ Methodology & Technical Steps
 
 ### 1. Feature Engineering
-- Created an **Age** column (Current Year - Year) to better represent depreciation.
+- Created an **Age** column (Current Year - Year) to represent depreciation better.
 - Handled categorical data using **Label Encoding** for the Brand, Model, and Condition columns.
 
 ### 2. Statistical Outlier Detection
@@ -51,4 +51,4 @@ I developed a user-friendly dashboard using **Streamlit**. It allows users to:
 - **Engine Size:** Larger engines generally command a premium, but only when paired with "New" or "Like New" conditions.
 
 ---
-*Created by Vrushank Tipnis as part of a Data Science Portfolio.*
+*Created as part of a Data Science Portfolio.*
